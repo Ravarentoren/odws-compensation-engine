@@ -1,0 +1,3 @@
+[submodule "spec/odws"]
+	path = spec/odws
+	url = https://github.com/Ravarentoren/open-driver-worktime-space.git
